@@ -6,7 +6,6 @@ Built by me while working as an IT recruiter, to speed up my own resume screenin
 
 **Live app:** https://alfieeya.github.io/vetted-app/
 
-> **Decision support only.** Vetted produces AI-generated suggestions. Scores can be wrong or biased, and a person must review every candidate before any hiring decision.
 
 ## What it does
 
