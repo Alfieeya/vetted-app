@@ -62,14 +62,6 @@ Extracted resume text is sent to Google's Gemini API for analysis. Resumes conta
 - Google's terms for the Gemini API differ between free and paid usage. Check the [current terms](https://ai.google.dev/gemini-api/terms) before using real candidate data
 - Use fake or your own resumes when testing
 
-## Limitations
-
-- Not a production hiring system. There is no backend, audit trail, data-deletion process or access control
-- AI scores can be inaccurate or biased, and rules on automated hiring tools vary by country and region
-- The API key lives in the browser, which is fine for a bring-your-own-key demo but not for a hosted service that uses a shared key
-- Scanned resumes need OCR before use
-- Free-tier Gemini keys have per-minute and daily limits, so large batches may produce "Failed" cards. Wait a minute and re-run those files
-
 
 ## Notes for developers
 
