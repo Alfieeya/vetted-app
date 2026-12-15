@@ -60,7 +60,6 @@ Extracted resume text is sent to Google's Gemini API for analysis. Resumes conta
 
 - Only use resumes you have the right to process
 - Google's terms for the Gemini API differ between free and paid usage. Check the [current terms](https://ai.google.dev/gemini-api/terms) before using real candidate data
-- Use fake or your own resumes when testing
 
 
 ## Notes for developers
